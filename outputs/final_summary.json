@@ -1,0 +1,32 @@
+﻿{
+  "project": "CASME3 Part A micro-expression temporal localization (Part 5)",
+  "date": "2026-11-26",
+  "data": {
+    "long_videos": {"sequences": 26, "subjects": 2, "frames": 73565, "micro_events": 67, "macro_events": 146},
+    "short_clips": {"clips": 697, "subjects": 88, "frames": 20922,
+      "split": {"train": {"clips": 474, "subjects": 62}, "val": {"clips": 119, "subjects": 13}, "test": {"clips": 104, "subjects": 13}}}
+  },
+  "short_clip_apex": {
+    "model": "ApexNet (Part4 features, 1D temporal CNN, apex heatmap)",
+    "val": {"mae_frames": 1.504201680672269, "median_err_frames": 1.0, "mean_rel_err": 0.08538252947433553, "hit_1": 0.6050420168067226, "hit_2": 0.8235294117647058, "hit_10pct": 0.6470588235294118},
+    "test": {"mae_frames": 1.8942307692307692, "median_err_frames": 1.0, "mean_rel_err": 0.09353798642165868, "hit_1": 0.5576923076923077, "hit_2": 0.7307692307692307, "hit_10pct": 0.6538461538461539},
+    "baseline_0_3T_mae": 3.0576923076923075
+  },
+  "long_video_spotting": {
+    "best": {"method": "Py-Feat 20 AU + HistGradientBoosting", "f1": 0.17647058823529413, "precision": 0.17391304347826086, "recall": 0.1791044776119403, "tp": 12, "fp": 57, "fn": 55,
+      "fold_test_f1": [0.0, 0.2105263157894737, 0.32432432432432434, 0.11320754716981132, 0.15384615384615385]},
+    "au_plus_handcrafted": {"f1": 0.16260162601626013, "precision": 0.17857142857142858, "recall": 0.14925373134328357, "tp": 10, "fp": 46, "fn": 57},
+    "appearance_diffcnn": {"f1": 0.058394160583941604, "precision": 0.05714285714285714, "recall": 0.05970149253731343, "tp": 4, "fp": 66, "fn": 63},
+    "appearance_flow_handcrafted": {"f1": 0.06716417910447761, "precision": 0.04477611940298507, "recall": 0.13432835820895522, "tp": 9, "fp": 192, "fn": 58},
+    "part4_feature_rule_windowcnn_f1_range": [0.005, 0.03]
+  },
+  "feature_audit": {
+    "part4_17dim_auc": {"micro_vs_background": 0.5045, "macro_vs_background": 0.5027, "any_expression_vs_background": 0.5045, "micro_vs_macro": 0.5268},
+    "roi_appearance_pooled_auc": {"brow": 0.756, "expr": 0.739, "mouth": 0.649}
+  },
+  "notes": [
+    "Repository excludes all raw data, ROI images, face frames and dataset archives due to CASME3 license/privacy.",
+    "Short-clip apex localization is usable; long-video spotting remains far below usable F1 and is limited by 2 subjects / 67 micro events.",
+    "Long-video predictions are for candidate/demo use only, not final accuracy."
+  ]
+}

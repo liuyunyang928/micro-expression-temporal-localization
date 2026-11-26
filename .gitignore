@@ -1,0 +1,9 @@
+# 忽略原始数据、特征、缓存、日志和人脸图像
+data/
+outputs/*.log
+outputs/*.jpg
+outputs/*.png
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env

@@ -1,0 +1,535 @@
+{
+  "folds": [
+    {
+      "fold": 0,
+      "val_f1": 0.0,
+      "thr": 0.1,
+      "test": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 4,
+        "fn": 10,
+        "per_sequence": {
+          "spNO.160_a": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "spNO.160_f": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 3
+          },
+          "spNO.160_k": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 1,
+            "fn": 2
+          },
+          "spNO.172_a": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "spNO.172_f": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "spNO.172_k": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 3
+          }
+        },
+        "boundary": {
+          "onset_mae": null,
+          "offset_mae": null,
+          "center_mae": null,
+          "n": 0
+        }
+      }
+    },
+    {
+      "fold": 1,
+      "val_f1": 0.0,
+      "thr": 0.1,
+      "test": {
+        "precision": 0.16666666666666666,
+        "recall": 0.2857142857142857,
+        "f1": 0.2105263157894737,
+        "tp": 2,
+        "fp": 10,
+        "fn": 5,
+        "per_sequence": {
+          "spNO.160_b": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 1,
+            "fn": 0
+          },
+          "spNO.160_g": {
+            "precision": 0.2,
+            "recall": 0.5,
+            "f1": 0.28571428571428575,
+            "tp": 1,
+            "fp": 4,
+            "fn": 1
+          },
+          "spNO.160_l": {
+            "precision": 0.16666666666666666,
+            "recall": 0.3333333333333333,
+            "f1": 0.2222222222222222,
+            "tp": 1,
+            "fp": 5,
+            "fn": 2
+          },
+          "spNO.172_b": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          },
+          "spNO.172_g": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "spNO.172_l": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          }
+        },
+        "boundary": {
+          "onset_mae": 0.5,
+          "offset_mae": 3.0,
+          "center_mae": 1.25,
+          "n": 2
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "val_f1": 0.0,
+      "thr": 0.1,
+      "test": {
+        "precision": 0.24,
+        "recall": 0.5,
+        "f1": 0.32432432432432434,
+        "tp": 6,
+        "fp": 19,
+        "fn": 6,
+        "per_sequence": {
+          "spNO.160_c": {
+            "precision": 0.14285714285714285,
+            "recall": 0.6666666666666666,
+            "f1": 0.23529411764705882,
+            "tp": 2,
+            "fp": 12,
+            "fn": 1
+          },
+          "spNO.160_h": {
+            "precision": 0.42857142857142855,
+            "recall": 0.75,
+            "f1": 0.5454545454545454,
+            "tp": 3,
+            "fp": 4,
+            "fn": 1
+          },
+          "spNO.160_m": {
+            "precision": 0.25,
+            "recall": 0.3333333333333333,
+            "f1": 0.28571428571428575,
+            "tp": 1,
+            "fp": 3,
+            "fn": 2
+          },
+          "spNO.172_c": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "spNO.172_h": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "spNO.172_m": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        "boundary": {
+          "onset_mae": 1.8333333333333333,
+          "offset_mae": 5.833333333333333,
+          "center_mae": 3.1666666666666665,
+          "n": 6
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "val_f1": 0.0,
+      "thr": 0.1,
+      "test": {
+        "precision": 0.1111111111111111,
+        "recall": 0.11538461538461539,
+        "f1": 0.11320754716981132,
+        "tp": 3,
+        "fp": 24,
+        "fn": 23,
+        "per_sequence": {
+          "spNO.160_d": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 22,
+            "fn": 8
+          },
+          "spNO.160_i": {
+            "precision": 0.6,
+            "recall": 0.17647058823529413,
+            "f1": 0.2727272727272727,
+            "tp": 3,
+            "fp": 2,
+            "fn": 14
+          },
+          "spNO.172_d": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "spNO.172_i": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          }
+        },
+        "boundary": {
+          "onset_mae": 1.3333333333333333,
+          "offset_mae": 2.3333333333333335,
+          "center_mae": 0.5,
+          "n": 3
+        }
+      }
+    },
+    {
+      "fold": 4,
+      "val_f1": 0.23076923076923078,
+      "thr": 0.1,
+      "test": {
+        "precision": 1.0,
+        "recall": 0.08333333333333333,
+        "f1": 0.15384615384615385,
+        "tp": 1,
+        "fp": 0,
+        "fn": 11,
+        "per_sequence": {
+          "spNO.160_e": {
+            "precision": 1.0,
+            "recall": 0.09090909090909091,
+            "f1": 0.16666666666666669,
+            "tp": 1,
+            "fp": 0,
+            "fn": 10
+          },
+          "spNO.160_j": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          },
+          "spNO.172_e": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "spNO.172_j": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          }
+        },
+        "boundary": {
+          "onset_mae": 1.0,
+          "offset_mae": 4.0,
+          "center_mae": 1.5,
+          "n": 1
+        }
+      }
+    }
+  ],
+  "overall": {
+    "precision": 0.17391304347826086,
+    "recall": 0.1791044776119403,
+    "f1": 0.17647058823529413,
+    "tp": 12,
+    "fp": 57,
+    "fn": 55,
+    "per_sequence": {
+      "spNO.160_a": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "spNO.160_b": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0
+      },
+      "spNO.160_c": {
+        "precision": 0.14285714285714285,
+        "recall": 0.6666666666666666,
+        "f1": 0.23529411764705882,
+        "tp": 2,
+        "fp": 12,
+        "fn": 1
+      },
+      "spNO.160_d": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 22,
+        "fn": 8
+      },
+      "spNO.160_e": {
+        "precision": 1.0,
+        "recall": 0.09090909090909091,
+        "f1": 0.16666666666666669,
+        "tp": 1,
+        "fp": 0,
+        "fn": 10
+      },
+      "spNO.160_f": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 3,
+        "fn": 3
+      },
+      "spNO.160_g": {
+        "precision": 0.2,
+        "recall": 0.5,
+        "f1": 0.28571428571428575,
+        "tp": 1,
+        "fp": 4,
+        "fn": 1
+      },
+      "spNO.160_h": {
+        "precision": 0.42857142857142855,
+        "recall": 0.75,
+        "f1": 0.5454545454545454,
+        "tp": 3,
+        "fp": 4,
+        "fn": 1
+      },
+      "spNO.160_i": {
+        "precision": 0.6,
+        "recall": 0.17647058823529413,
+        "f1": 0.2727272727272727,
+        "tp": 3,
+        "fp": 2,
+        "fn": 14
+      },
+      "spNO.160_j": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      },
+      "spNO.160_k": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 2
+      },
+      "spNO.160_l": {
+        "precision": 0.16666666666666666,
+        "recall": 0.3333333333333333,
+        "f1": 0.2222222222222222,
+        "tp": 1,
+        "fp": 5,
+        "fn": 2
+      },
+      "spNO.160_m": {
+        "precision": 0.25,
+        "recall": 0.3333333333333333,
+        "f1": 0.28571428571428575,
+        "tp": 1,
+        "fp": 3,
+        "fn": 2
+      },
+      "spNO.172_a": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "spNO.172_b": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      },
+      "spNO.172_c": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "spNO.172_d": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "spNO.172_e": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "spNO.172_f": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2
+      },
+      "spNO.172_g": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "spNO.172_h": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2
+      },
+      "spNO.172_i": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      },
+      "spNO.172_j": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "spNO.172_k": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 3
+      },
+      "spNO.172_l": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      },
+      "spNO.172_m": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    }
+  }
+}
